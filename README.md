@@ -1,0 +1,1 @@
+This is BERTMap, an application that lets you see the umap representation of every word within the huggingface model `prajjwal1/bert-medium`. Everything about this was vibecoded. I am planning on making a deployment though.
